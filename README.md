@@ -1,18 +1,18 @@
 git add .
 git commit -m "Primer version: Mi App para ganar BTC"
 git branch -M main
-git remote add origin https://github.com/TUUSUARIO/TuProyecto.git
+git remote add origin https://github.com/waaeabad/TuProyecto.git
 git push -u origin main
 <!DOCTYPE html>
 <html>
 <head>
-    <title>GANAR BTC GRATIS | TU MARCA</title>
+    <title>GANAR BTC GRATIS | Waaeabad</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
         <h1>🎤 GANA SATOSHIS CADA HORA ⏰</h1>
-        <input type="text" id="walletAddress" placeholder="Pega tu Wallet aquí">
+        <input type="text" id="walletAddress" placeholder="Pega tu Wallet aquí">16Pv1dVSf6q3wd6CFH5bjTk54d8j4y87M4
         <button onclick="ganarBTC()">¡RECLAMAR AHORA!</button>
         <div id="resultado"></div>
     </div>
@@ -39,7 +39,7 @@ git push -u origin main
 
         <main>
             <div class="wallet-box">
-                <label>🔗 Tu Dirección BTC:</label>
+                <label>🔗 Tu Dirección BTC 16Pv1dVSf6q3wd6CFH5bjTk54d8j4y87M4:</label>
                 <input type="text" id="walletInput" placeholder="bc1q... o 1...">
             </div>
 
@@ -125,5 +125,5 @@ git init
 git add .
 git commit -m "Versión Inicial: Street BTC Project"
 git branch -M main
-git remote add origin https://github.com/TU_USUARIO/Street-BTC.git
+git remote add origin https://github.com//waaeabad Street-BTC.git
 git push -u origin main
