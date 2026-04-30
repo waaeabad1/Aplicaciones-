@@ -121,3 +121,9 @@ function mostrarMensaje(texto, tipo) {
 
 console.log("%c🎤 STREET BTC CARGADO", "font-size:20px; color:gold; font-weight:bold");
 console.log("Listo para generar y acumular sats 💸");
+git init
+git add .
+git commit -m "Versión Inicial: Street BTC Project"
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/Street-BTC.git
+git push -u origin main
