@@ -17,6 +17,50 @@ git push -u origin main
         <div id="resultado"></div>
     </div>
     <script src="script.js"></script>
+📁 BTC-Earn-Project
+ ┣ 📄 index.html      (La página)
+ ┣ 📄 style.css       (El diseño y flow)
+ ┣ 📄 script.js       (La lógica)
+ ┗ 📄 README.md       (La descripción para GitHub)
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎤 STREET BTC | GANA SATOSHIS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💸 STREET BTC 💸</h1>
+            <p>El proyecto que paga. Minteando desde la calle.</p>
+        </header>
+
+        <main>
+            <div class="wallet-box">
+                <label>🔗 Tu Dirección BTC:</label>
+                <input type="text" id="walletInput" placeholder="bc1q... o 1...">
+            </div>
+
+            <button id="claimBtn" onclick="reclamarBTC()">🚀 RECLAMAR SATOSHIS</button>
+            
+            <div id="mensaje" class="mensaje"></div>
+
+            <div class="stats">
+                <p>Total Ganado: <span id="total">0</span> sats</p>
+                <p>Usuarios Activos: 1,337 ⚡</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with ❤️ & Hip Hop | Conecta tu Wallet y genera</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
 
 
 // 🎤 STREET BTC - SCRIPT PRINCIPAL
